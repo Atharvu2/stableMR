@@ -1,7 +1,5 @@
 # Assessing Scientific Papers and Venues in Academic Networks using Temporal Decay Variants
 
-Ramya D Shetty, Atharv Upadhyaya, Rashmi M, Rashmi Naveen Raj, and Vasudeva
-
 This repository contains the implementation, experimental notebook and numerical results associated with the study. Four MR-Rank configurations are evaluated using exponential and logarithmic temporal weighting and two fixed parameter pairs. The paper-level temporal hybrid is evaluated separately against citation-based and temporal baselines.
 
 ## Repository contents
