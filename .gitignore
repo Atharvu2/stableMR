@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+inputs/
+stablemr_inputs/
+mr_rank_results/
+regenerated/
+HepPh.npz
+*.partial
+.env

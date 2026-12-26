@@ -1,0 +1,19 @@
+
+##### test cutoff 2013 (targets 2014-2016), validation cutoff 2010; n=6012, share with later citation=0.189, selector chose: raw, hybrid w=0.3, baseline knobs {'tau': 5, 'kappa': 0.25, 'tau_a': 1.5}
+
+##### test cutoff 2012 (targets 2013-2015), validation cutoff 2009; n=5414, share with later citation=0.180, selector chose: raw, hybrid w=0.3, baseline knobs {'tau': 5, 'kappa': 0.25, 'tau_a': 3}
+
+##### test cutoff 2011 (targets 2012-2014), validation cutoff 2008; n=4803, share with later citation=0.177, selector chose: raw, hybrid w=0.3, baseline knobs {'tau': 5, 'kappa': 0.25, 'tau_a': 1.5}
+
+##### test cutoff 1997 (targets 1998-2000), validation cutoff 1994; n=14013, share with later citation=0.696, selector chose: percentile, hybrid w=0.1, baseline knobs {'tau': 1, 'kappa': 2, 'tau_a': 1.5}
+
+##### test cutoff 1996 (targets 1997-1999), validation cutoff 1993; n=10481, share with later citation=0.726, selector chose: percentile, hybrid w=3, baseline knobs {'tau': 1, 'kappa': 1, 'tau_a': 1.5}
+Unusable validation MR fit; omitting C and D: 1992 3 1.3684210526315792 1
+
+##### test cutoff 1995 (targets 1996-1998), validation cutoff 1992; n=7276, share with later citation=0.751, selector chose: raw, hybrid w=0, baseline knobs {'tau': 1, 'kappa': 0, 'tau_a': 1.5}
+
+##### test cutoff 2012 (targets 2013-2015), validation cutoff 2009; n=537, share with later citation=0.088, selector chose: percentile, hybrid w=1, baseline knobs {'tau': 3, 'kappa': 2, 'tau_a': 1.5}
+
+##### test cutoff 2011 (targets 2012-2014), validation cutoff 2008; n=513, share with later citation=0.105, selector chose: percentile, hybrid w=1, baseline knobs {'tau': 2, 'kappa': 1, 'tau_a': 1.5}
+
+##### test cutoff 2010 (targets 2011-2013), validation cutoff 2007; n=478, share with later citation=0.146, selector chose: percentile, hybrid w=1, baseline knobs {'tau': 1, 'kappa': 1, 'tau_a': 3}

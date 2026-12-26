@@ -1,0 +1,15 @@
+observed agreement 30423 30561
+[sanity HepPh subset] papers=30561 edges=347327 years 1992-2002 | share of edges where citing paper is OLDER than cited paper: 0.336% | median lag 2y | share lag==0: 16.0%
+exp 0.4 0.9 11 0.0006430992360477721 0.22600944791477198 0.27610467278316764
+log 0.4 0.9 11 0.0006399875141388882 0.2177313386736996 0.26889653738179675
+exp 0.25 0.7 13 0.0007015243414827068 0.2815726506036689 0.35992084500057486
+log 0.25 0.7 13 0.000694701510248126 0.2773137962840774 0.3581621746985964
+
+##### test cutoff 1997 (targets 1998-2000), validation cutoff 1994; n=14013, share with later citation=0.696, selector chose: percentile, hybrid w=0.1, baseline knobs {'tau': 1, 'kappa': 2, 'tau_a': 1.5}
+
+##### test cutoff 1996 (targets 1997-1999), validation cutoff 1993; n=10481, share with later citation=0.726, selector chose: percentile, hybrid w=3, baseline knobs {'tau': 1, 'kappa': 1, 'tau_a': 1.5}
+Unusable validation MR fit; omitting C and D: 1992 3 1.3684210526315792 1
+
+##### test cutoff 1995 (targets 1996-1998), validation cutoff 1992; n=7276, share with later citation=0.751, selector chose: raw, hybrid w=0, baseline knobs {'tau': 1, 'kappa': 0, 'tau_a': 1.5}
+HepPh_scores.csv shape (16, 14) (16, 14) strings equal True max numerical difference 8.326672684688674e-17
+HepPh_intervals.csv shape (9, 9) (9, 9) strings equal True max numerical difference 9.389190813724468e-17

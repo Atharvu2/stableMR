@@ -1,0 +1,13 @@
+[sanity Business] papers=8859 edges=11013 years 1948-2017 | share of edges where citing paper is OLDER than cited paper: 0.027% | median lag 6y | share lag==0: 1.2%
+exp 0.4 0.9 40 0.0008881062037084952 0.5614234592110272 0.6263989433866254
+log 0.4 0.9 45 0.0009812810830921433 0.5572512857829424 0.622139508736403
+exp 0.25 0.7 41 0.0009088162705843744 0.5686848579364551 0.6339654635924538
+log 0.25 0.7 51 0.0009863368395833872 0.5647868661027653 0.6300309517852241
+
+##### test cutoff 2013 (targets 2014-2016), validation cutoff 2010; n=6012, share with later citation=0.189, selector chose: raw, hybrid w=0.3, baseline knobs {'tau': 5, 'kappa': 0.25, 'tau_a': 1.5}
+
+##### test cutoff 2012 (targets 2013-2015), validation cutoff 2009; n=5414, share with later citation=0.180, selector chose: raw, hybrid w=0.3, baseline knobs {'tau': 5, 'kappa': 0.25, 'tau_a': 3}
+
+##### test cutoff 2011 (targets 2012-2014), validation cutoff 2008; n=4803, share with later citation=0.177, selector chose: raw, hybrid w=0.3, baseline knobs {'tau': 5, 'kappa': 0.25, 'tau_a': 1.5}
+Business_scores.csv shape (18, 14) (18, 14) strings equal True max numerical difference 5.551115123125783e-17
+Business_intervals.csv shape (12, 9) (12, 9) strings equal True max numerical difference 9.71445146547012e-17
