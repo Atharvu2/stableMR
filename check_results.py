@@ -1,5 +1,4 @@
-"""Recompute full-graph diagnostics and all held-out scores/intervals for one dataset.
-Does not modify results. Requires the pinned dependencies."""
+
 import argparse
 from pathlib import Path
 import numpy as np
