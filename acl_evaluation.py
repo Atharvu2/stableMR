@@ -1,4 +1,4 @@
-"""Reproduce Table 5 using the ACL records obtained by the audit notebook."""
+"""Temporal hybrid evaluation on the ACL collection."""
 from pathlib import Path
 from itertools import product
 import argparse

@@ -1,5 +1,5 @@
 """Recompute full-graph diagnostics and all held-out scores/intervals for one dataset.
-Does not modify archived_results. Requires the pinned dependencies."""
+Does not modify results. Requires the pinned dependencies."""
 import argparse
 from pathlib import Path
 import numpy as np
@@ -30,7 +30,7 @@ def read_hep(edge_file, date_file):
     return full, sub
 
 def compare(frame, file):
-    expected = pd.read_csv(ROOT / "archived_results" / file)
+    expected = pd.read_csv(ROOT / "results" / file)
     assert tuple(frame.columns) == tuple(expected.columns)
     assert frame.select_dtypes(exclude="number").equals(expected.select_dtypes(exclude="number"))
     a = frame.select_dtypes("number").to_numpy()
